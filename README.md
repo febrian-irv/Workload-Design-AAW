@@ -1,4 +1,4 @@
-Nama: Febrian Irvansyah
+Nama: Febrian Irvansyah  
 NPM: 2206083584
 
 # Event-Driven dengan RabbitMQ
